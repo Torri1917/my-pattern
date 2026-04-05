@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Имя Фамилия - Персональный Сайт</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+
+<div id="preloader">
+    <div class="loader"></div>
+</div>
+
+<header>
+    <div class="container" style="display: flex; justify-content: space-between; align-items: center;">
+        <a href="#" class="logo">Имя Фамилия</a>
+        <nav>
+            <ul>
+                <li><a href="#hero">Главная</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section id="hero">
+        <div class="container">
+            <div class="hero-text fade-in">
+                <h1>Привет, я Имя Фамилия</h1>
+                <p>Творческий [Ваша профессия] | Дизайнер | Разработчик</p>
+                <a href="#contact" class="cta-button">Связаться со мной</a>
+            </div>
+            <div class="hero-image slide-in-right">
+                <img src="" alt="Ваша фотография">
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container slide-in-left">
+            <img src="" alt="О себе">
+            <h2>Обо мне</h2>
+            <p>Я увлеченный [Ваша профессия] с многолетним опытом работы в [Области].  Я специализируюсь на создании [Тип проектов] и всегда стремлюсь к инновациям и высоким стандартам качества.</p>
+            <p>Мой подход основан на [Ваши принципы работы], что позволяет мне успешно решать сложные задачи и достигать поставленных целей.  Я постоянно развиваюсь и слежу за новыми технологиями, чтобы предлагать своим клиентам самые современные и эффективные решения.</p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container fade-in">
+            <h2>Навыки</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fas fa-code skill-icon"></i>
+                    <h3>Веб-разработка</h3>
+                    <p>HTML, CSS, JavaScript, React, Node.js</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-paint-brush skill-icon"></i>
+                    <h3>Дизайн</h3>
+                    <p>UI/UX, Adobe Photoshop, Figma</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-database skill-icon"></i>
+                    <h3>Базы данных</h3>
+                    <p>MySQL, PostgreSQL, MongoDB</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-mobile-alt skill-icon"></i>
+                    <h3>Мобильная разработка</h3>
+                    <p>React Native, Flutter</p>
+                </div>
+                <div class="skill-card">
+                    <i class="fas fa-search skill-icon"></i>
+                    <h3>SEO</h3>
+                    <p>Оптимизация сайтов для поисковых систем</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="container">
+            <h2>Портфолио</h2>
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="" alt="Проект 1">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="" alt="Проект 2">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="" alt="Проект 3">
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container fade-in">
+            <h2>Связаться со мной</h2>
+            <div class="contact-form">
+                <form action="#" method="post">
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit">Отправить</button>
+                </form>
+            </div>
+
+            <div class="social-icons">
+                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        &copy; 2024 Имя Фамилия. Все права защищены.
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
